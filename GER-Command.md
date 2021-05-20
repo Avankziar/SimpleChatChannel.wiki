@@ -65,9 +65,9 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/re &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||
 |**/r &lt;Nachricht...&gt;**||
 |**/w &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||
-|**/clch **||
+|**/clch**||
 |||
 |**/mail**||
 |**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**||
 |**/mail read &lt;ID&gt;**||
-|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;|&gt; &lt;Nachricht...&gt;**||
+|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**||
