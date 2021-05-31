@@ -32,11 +32,11 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 ||||
 |**/scc pc**|Zwischenbefehl|BungeeCord & Spigot|
 |**/scc pc ban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Bannt den Spieler aus dem PC.|BungeeCord & Spigot|
-|**/scc pc changepassword &lt;Channelnamen&gt; &lt;Neues Passwort&gt;**||BungeeCord & Spigot|
-|**/scc pc channels**||BungeeCord & Spigot|
-|**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**||BungeeCord & Spigot|
-|**/scc pc create &lt;Channelnamen&gt; &lt;Passwort&gt;**||BungeeCord & Spigot|
-|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**||BungeeCord & Spigot|
+|**/scc pc changepassword &lt;Channelnamen&gt; &lt;Neues Passwort&gt;**|Ändert das Passwort des permanenten Channels|BungeeCord & Spigot|
+|**/scc pc channels &lt;Channelnamen&gt;**|Zeigt alle permanenten Channels an mit Infobefehl.|BungeeCord & Spigot|
+|**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**|Ändert die Basisfarbe des permanenten Channels|BungeeCord & Spigot|
+|**/scc pc create &lt;Channelnamen&gt; [Passwort]**|Erstellt einen permanenten Channel optional mit Passwort.|BungeeCord & Spigot|
+|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**|Löscht den|BungeeCord & Spigot|
 |**/scc pc info &lt;Channelnamen&gt;**||BungeeCord & Spigot|
 |**/scc pc inherit &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
 |**/scc pc invite &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
