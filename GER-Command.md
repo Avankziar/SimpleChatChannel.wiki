@@ -10,64 +10,64 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 * <[] <>> [] [] = Argumentenreige ist Plicht, jedoch bei einer Angabe von 2 Argumenten, ist das 1 Argument nicht mehr optional.
 
 # Scc Base
-|Benutzung|Beschreibung|
-|----------|-----------|
-|**/scc**|Infobefehl. Gibt alle beinhalteten Befehle vom Plugin, wieder.|
-|**/scc book &lt;Name des Buches&gt;**|Öffnet ein Buch, welches mit /scc item hinterlegt wurde. Es funktionieren nur signierte Bücher. Nur ausführtbar, wenn die Jar auf Spigotserver installiert ist.|
-|**/scc broadcast &lt;Nachricht...&gt;**|Schreib einen Rundnachricht an alle Spieler. Kann per Console ausgeführt werden. Wenn eine Spigotconsole dies ausführt und BungeeCord angeschlossen ist, wird die Nachricht auf zum BungeeCord übermittelt und dort allen Spielern im Netzwerk gesendet.|
-|**/scc channel &lt;Channel&gt;**||
-|**/scc channelgui**||
-|**/scc ignore &lt;Spielernamen&gt;**||
-|**/scc ignorelist [Spielernamen]**||
-|**/scc item**||
-|**/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;**||
-|**/scc item replacer**||
-|**/scc mute &lt;Spielername&gt; [Format: y:<Zahl>;M:<Zahl>;d:<Zahl>;H:<Zahl>;m:<Zahl> oder s:<Zahl>**||
-|**/scc unmute &lt;Spielernamen&gt;**||
-|**/scc option**|Zwischenbefehl|
-|**/scc option channel**||
-|**/scc option join**||
-|**/scc option spy**||
-|**/scc updateplayer &lt;Spielernamen&gt;**||
-|||
-|**/scc pc**|Zwischenbefehl|
-|**/scc pc ban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
+|Benutzung|Beschreibung|Funktioniert auf|
+|----------|-----------|-----------|
+|**/scc**|Infobefehl. Gibt alle beinhalteten Befehle vom Plugin, wieder.|BungeeCord & Spigot|
+|**/scc book &lt;Name des Buches&gt;**|Öffnet ein Buch, welches mit /scc item hinterlegt wurde. Es funktionieren nur signierte Bücher.|Spigot|
+|**/scc broadcast &lt;Nachricht...&gt;**|Schreib einen Rundnachricht an alle Spieler. Kann per Console ausgeführt werden. Wenn eine Spigotconsole dies ausführt und BungeeCord angeschlossen ist, wird die Nachricht auf zum BungeeCord übermittelt und dort allen Spielern im Netzwerk gesendet.|BungeeCord & Spigot|
+|**/scc channel &lt;Channel&gt;**||BungeeCord & Spigot|
+|**/scc channelgui**||Spigot|
+|**/scc ignore &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc ignorelist [Spielernamen]**||BungeeCord & Spigot|
+|**/scc item**||Spigot|
+|**/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;**||Spigot|
+|**/scc item replacer**||Spigot|
+|**/scc mute &lt;Spielername&gt; [Format: y:<Zahl>;M:<Zahl>;d:<Zahl>;H:<Zahl>;m:<Zahl> oder s:<Zahl>**||BungeeCord & Spigot|
+|**/scc unmute &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc option**|Zwischenbefehl|BungeeCord & Spigot|
+|**/scc option channel**||BungeeCord & Spigot|
+|**/scc option join**||BungeeCord & Spigot|
+|**/scc option spy**||BungeeCord & Spigot|
+|**/scc updateplayer &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+||||
+|**/scc pc**|Zwischenbefehl|BungeeCord & Spigot|
+|**/scc pc ban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & SpiBungeeCord & Spigot|got|
 |**/scc pc changepassword &lt;Channelnamen&gt; &lt;Neues Passwort&gt;**||
-|**/scc pc channels**||
-|**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**||
-|**/scc pc create &lt;Channelnamen&gt; &lt;Passwort&gt;**||
-|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**||
-|**/scc pc info &lt;Channelnamen&gt;**||
-|**/scc pc inherit &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
-|**/scc pc invite &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
-|**/scc pc join &lt;Channelnamen&gt; [Passwort]**||
-|**/scc pc kick &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
-|**/scc pc leave &lt;Channelnamen&gt; [bestätigen]**||
-|**/scc pc namecolor &lt;Channelnamen&gt; &lt;ColorCode&gt;**||
-|**/scc pc player &lt;Spielernamen&gt;**||
-|**/scc pc rename &lt;Channelnamen&gt; &lt;Neuer Name&gt;**||
-|**/scc pc symbol &lt;Channelnamen&gt; &lt;Symbol&gt;**||
-|**/scc pc unban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
-|**/scc pc vice &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||
-|||
-|**/scc tc**|Zwischenbefehl|
-|**/scc tc ban &lt;Spielernamen&gt;**||
-|**/scc tc changepassword &lt;Passwort&gt;**||
-|**/scc tc create &lt;Channelnamen&gt;**||
-|**/scc tc info**||
-|**/scc tc invite &lt;Spielernamen&gt;**||
-|**/scc tc join &lt;Channelnamen&gt;**||
-|**/scc tc kick &lt;Spielernamen&gt;**||
-|**/scc tc leave**||
-|**/scc tc unban &lt;Spielernamen&gt;**||
-|||
-|**/msg &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||
-|**/re &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||
-|**/r &lt;Nachricht...&gt;**||
-|**/w &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||
-|**/clch**||
-|||
-|**/mail**||
-|**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**||
-|**/mail read &lt;ID&gt;**||
-|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**||
+|**/scc pc channels**||BungeeCord & Spigot|
+|**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**||BungeeCord & Spigot|
+|**/scc pc create &lt;Channelnamen&gt; &lt;Passwort&gt;**||BungeeCord & Spigot|
+|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**||BungeeCord & Spigot|
+|**/scc pc info &lt;Channelnamen&gt;**||BungeeCord & Spigot|
+|**/scc pc inherit &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc invite &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc join &lt;Channelnamen&gt; [Passwort]**||BungeeCord & Spigot|
+|**/scc pc kick &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc leave &lt;Channelnamen&gt; [bestätigen]**||BungeeCord & Spigot|
+|**/scc pc namecolor &lt;Channelnamen&gt; &lt;ColorCode&gt;**||BungeeCord & Spigot|
+|**/scc pc player &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc rename &lt;Channelnamen&gt; &lt;Neuer Name&gt;**||BungeeCord & Spigot|
+|**/scc pc symbol &lt;Channelnamen&gt; &lt;Symbol&gt;**||BungeeCord & Spigot|
+|**/scc pc unban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc vice &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+||||
+|**/scc tc**|Zwischenbefehl|BungeeCord & Spigot|
+|**/scc tc ban &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc tc changepassword &lt;Passwort&gt;**||BungeeCord & Spigot|
+|**/scc tc create &lt;Channelnamen&gt;**||BungeeCord & Spigot|
+|**/scc tc info**||BungeeCord & Spigot|
+|**/scc tc invite &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc tc join &lt;Channelnamen&gt;**||BungeeCord & Spigot|
+|**/scc tc kick &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc tc leave**||BungeeCord & Spigot|
+|**/scc tc unban &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+||||
+|**/msg &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
+|**/re &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
+|**/r &lt;Nachricht...&gt;**||BungeeCord & Spigot|
+|**/w &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
+|**/clch**||BungeeCord & Spigot|
+||||
+|**/mail**||BungeeCord & Spigot|
+|**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/mail read &lt;ID&gt;**||BungeeCord & Spigot|
+|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
