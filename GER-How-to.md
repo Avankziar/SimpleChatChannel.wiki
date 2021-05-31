@@ -1,0 +1,147 @@
+# Plugin
+Stand 31.05.2021
+plugin.yml
+```
+name: SimpleChatChannels
+main: main.java.me.avankziar.scc.spigot.SimpleChatChannels
+version: 40
+author: Avankziar
+api-version: 1.16
+description: A Chat Plugin
+softdepend: [AfkRecord]
+```
+
+bungee.yml
+```
+name: SimpleChatChannels
+main: main.java.me.avankziar.scc.bungee.SimpleChatChannels
+version: 40
+author: Avankziar
+softdepends: [AfkRecord]
+```
+# Config
+## Basic
+```
+Language: GER //ENG für Englisch, GER für Deutsch, für den Rest siehe Sprache
+Server: wirtschaft //Wie der Spigotserver heißt. (Auf Bungeecord ist das egal).
+IsBungeeActive: true //Ob Bungeecord aktiv ist (Auf dem Bungeecord ist das egal).
+```
+## Mysql
+```
+Mysql:
+  Status: true
+  Host: 127.0.0.1
+  Port: 3306
+  DatabaseName: mydatabase
+  SSLEnabled: false
+  AutoReconnect: true
+  VerifyServerCertificate: false
+  User: admin
+  Password: not_0123456789
+  TableNameI: simplechatchannelsPlayerData
+  TableNameII: simplechatchannelsIgnorelist
+  TableNameIII: simplechatchannelsPermanentChannels
+  TableNameIV: simplechatchannelsItemJson
+  TableNameV: simplechatchannelsPlayerUsedChannels
+  TableNameVI: simplechatchannelsChatMails
+```
+## Mail
+```
+Use:
+  Mail: true //Nutzt man die Mail befehle? Sonst werden die garnicht erst geladen.
+Mail:
+  UseChannelForMessageParser: Global //Der "Channel", in welche die Mail mit formatiert werden.
+  ConsoleReplacerInSendedMails: Console //Der Name der Console, falls die Console Mails schreibt.
+  CCSeperator: '@' //Der CC Seperator, aka wenn man mehreren Spieler schreiben möchte, wie Avankziar@Tragur@kuroinuki etc.
+  SubjectMessageSeperator: <|> //Der Seperator zwischen Betreff und der eigentlichen Nachricht.
+```
+## Vordefinierte Channels
+```
+PrivateChannel:
+  UseDynamicColor: true //Wenn man möchte kann man eine Auswahl an Farben für den PrivatChat haben, siehe mehr bei PrivatChannel
+  DynamicColorPerPlayerChat:
+  - '&#F5A9F2'
+  - '&#F7819F'
+  - '&#FA58F4'
+  - '&#FE2E64'
+  - '&#FF00FF'
+  - '&#DF013A'
+  - '&#B404AE'
+  - '&#8A0829'
+  - '&#D0A9F5'
+  - '&#D0A9F5'
+  - '&#9A2EFE'
+PermanentChannel:
+  AmountPerPlayer: 1 //Wieviel permanente Channel pro Spieler als Eigentümer existieren dürfen.
+  InviteCooldown: 60 //Wie lange man warten muss, bis man wieder jemanden einladen darf in Sekunden.
+TemporaryChannel:
+  InviteCooldown: 60//Wie lange man warten muss, bis man wieder jemanden einladen darf in Sekunden.
+```
+## Sonstiges
+```
+Mute:
+  SendGlobal: true //Soll, wenn jemand gemutet wird, das Global ausgestrahlt wird.
+CleanUp:
+  RunAutomaticByRestart: true //Soll das Cleanup überhaupt ausgeführt werden?
+  DeletePlayerWhichJoinIsOlderThanDays: 120 //Wie lange muss ein Spieler nicht gejoint sein, damit seine Daten gelöscht werden sollen.
+  DeleteReadedMailWhichIsOlderThanDays: 120 //Wie alt muss eine gelesene Mail sein, damit diese gelöscht wird.
+```
+## ChatReplacer
+Die ist sehr viel machbar. Konkret folgt es meist immer einem Schema.
+Meist gibt es einen Anfang, Mittelteil und Ende.
+Anfang und Ende definieren den Replacer. Aka welcher hier gemeint ist. Der Mittelteil definiert denn den Inhalt.
+Hier mal ein paar Beispiele:
+|Funktion|ChatInput|Was rauskommt|
+|---------|--------|----------|
+||||
+||||
+||||
+||||
+```
+ChatReplacer:
+  Command:
+    RunCommandStart: cmd|/ 
+    SuggestCommandStart: cmd/
+    CommandStartReplacer: '&7[&fClickCmd: '
+    CommandEndReplacer: '&7]'
+    SpaceReplacer: +
+  Item:
+    Start: <item
+    Seperator: ':'
+    End: '>'
+  Book:
+    Start: <book
+    Seperator: ':'
+    End: '>'
+  Emoji:
+    Start: :|
+    End: '|:'
+  Mention:
+    Start: '@@'
+    Color: '&4'
+    SoundEnum: ENTITY_WANDERING_TRADER_REAPPEARED
+  Position:
+    Replacer: <pos>
+    Replace: '&7[&9%server% &d%world% &e%x% %y% %z%&7]'
+  NewLine: ~!~
+```
+## Gui
+```
+Gui:
+  ActiveTerm: '&a✔' //Wenn ein Wert true ist, wird das hier stattdessen angezeigt.
+  DeactiveTerm: '&c✖' //Wenn ein Wert false ist, wird das hier stattdessen angezeigt.
+  Channels:
+    RowAmount: 6 //Die Größe des Gui.
+GuiList: //Do not touchy
+- CHANNELS
+- DUMMY
+```
+# Permission
+# Sprache
+# ChatTitle
+# Channels
+# Emoji
+# Wordfilter
+# Gui
+# PrivateChannel
+Farben und so
