@@ -70,4 +70,4 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/mail**|Zeigt alle ungelesenen Mails an.|BungeeCord & Spigot|
 |**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**|Zeigt die letzten Nachrichten an.|BungeeCord & Spigot|
 |**/mail read &lt;ID&gt;**|Liest die Mail.|BungeeCord & Spigot|
-|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**|Sendet eine Mail. Bsp.: **/mail send Avankziar@Tragur@kuroinuki Dies hier ist der Betreff &lt;|&gt; Dies ist die Nachricht. &cFarben sowie alle Replacer des Chats sind möglich. Befehle, Item etc.**|BungeeCord & Spigot|
+|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**|Sendet eine Mail. Bsp.: **/mail send Avankziar@Tragur@kuroinuki Dies hier ist der Betreff &lt;Trennzeichen von der Config&gt; Dies ist die Nachricht. &cFarben sowie alle Replacer des Chats sind möglich. Befehle, Item etc.**|BungeeCord & Spigot|
