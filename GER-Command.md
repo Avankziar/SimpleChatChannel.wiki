@@ -15,24 +15,24 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/scc**|Infobefehl. Gibt alle beinhalteten Befehle vom Plugin, wieder.|BungeeCord & Spigot|
 |**/scc book &lt;Name des Buches&gt;**|Öffnet ein Buch, welches mit /scc item hinterlegt wurde. Es funktionieren nur signierte Bücher.|Spigot|
 |**/scc broadcast &lt;Nachricht...&gt;**|Schreib einen Rundnachricht an alle Spieler. Kann per Console ausgeführt werden. Wenn eine Spigotconsole dies ausführt und BungeeCord angeschlossen ist, wird die Nachricht auf zum BungeeCord übermittelt und dort allen Spielern im Netzwerk gesendet.|BungeeCord & Spigot|
-|**/scc channel &lt;Channel&gt;**||BungeeCord & Spigot|
-|**/scc channelgui**||Spigot|
-|**/scc ignore &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc ignorelist [Spielernamen]**||BungeeCord & Spigot|
-|**/scc item**||Spigot|
-|**/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;**||Spigot|
-|**/scc item replacer**||Spigot|
-|**/scc mute &lt;Spielername&gt; [Format: y:<Zahl>;M:<Zahl>;d:<Zahl>;H:<Zahl>;m:<Zahl> oder s:<Zahl>**||BungeeCord & Spigot|
-|**/scc unmute &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc channel &lt;Channel&gt;**|Aktiviert oder deaktiviert Channel|BungeeCord & Spigot|
+|**/scc channelgui**|Öffnet eine Menü, wo die Channels aktiviert oder deaktiviert werden können.|Spigot|
+|**/scc ignore &lt;Spielernamen&gt;**|Nimmt oder setzten den Spieler auf die eigene Ignorierungsliste|BungeeCord & Spigot|
+|**/scc ignorelist [Spielernamen]**|Öffnet die eigene oder die vom angegebenen Spieler Ignorierungsliste|BungeeCord & Spigot|
+|**/scc item**|Öffnet ein Menü, wo man Items für seine Replacer im Chat einstellen kann.|Spigot|
+|**/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;**|Benennt den Zugangsnamen für die Replacer um.|Spigot|
+|**/scc item replacer**|Zeigt alle Replacer an.|Spigot|
+|**/scc mute &lt;Spielername&gt; [Format: y:<Zahl>;M:<Zahl>;d:<Zahl>;H:<Zahl>;m:<Zahl> oder s:<Zahl> ... (Mehrfache Angaben möglich]**|Mutet einen Spieler|BungeeCord & Spigot|
+|**/scc unmute &lt;Spielernamen&gt;**|Entmutet einen Spieler|BungeeCord & Spigot|
 |**/scc option**|Zwischenbefehl|BungeeCord & Spigot|
-|**/scc option channel**||BungeeCord & Spigot|
-|**/scc option join**||BungeeCord & Spigot|
-|**/scc option spy**||BungeeCord & Spigot|
-|**/scc updateplayer &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc option channel**|Aktiviert oder Deaktiviert die Nachricht beim Joinen, welche Aktivien Channels man hat.|BungeeCord & Spigot|
+|**/scc option join**|Aktiviert oder Deaktiviert die Nachrichten, wenn Spieler den Server betreten oder verlassen.|BungeeCord & Spigot|
+|**/scc option spy**|Aktiviert oder deaktiviert die Spy-Funktion|BungeeCord & Spigot|
+|**/scc updateplayer &lt;Spielernamen&gt;**|Updatet alle Channel des angegeben Spielers nach Ntzungsrechte.|BungeeCord & Spigot|
 ||||
 |**/scc pc**|Zwischenbefehl|BungeeCord & Spigot|
-|**/scc pc ban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & SpiBungeeCord & Spigot|got|
-|**/scc pc changepassword &lt;Channelnamen&gt; &lt;Neues Passwort&gt;**||
+|**/scc pc ban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Bannt den Spieler aus dem PC.|BungeeCord & Spigot|
+|**/scc pc changepassword &lt;Channelnamen&gt; &lt;Neues Passwort&gt;**||BungeeCord & Spigot|
 |**/scc pc channels**||BungeeCord & Spigot|
 |**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**||BungeeCord & Spigot|
 |**/scc pc create &lt;Channelnamen&gt; &lt;Passwort&gt;**||BungeeCord & Spigot|
