@@ -13,8 +13,8 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |Benutzung|Beschreibung|
 |----------|-----------|
 |**/scc**|Infobefehl. Gibt alle beinhalteten Befehle vom Plugin, wieder.|
-|**/scc book &lt;Name des Buches&gt;**||
-|**/scc broadcast &lt;Nachricht...&gt;**||
+|**/scc book &lt;Name des Buches&gt;**|Öffnet ein Buch, welches mit /scc item hinterlegt wurde. Es funktionieren nur signierte Bücher. Nur ausführtbar, wenn die Jar auf Spigotserver installiert ist.|
+|**/scc broadcast &lt;Nachricht...&gt;**|Schreib einen Rundnachricht an alle Spieler. Kann per Console ausgeführt werden. Wenn eine Spigotconsole dies ausführt und BungeeCord angeschlossen ist, wird die Nachricht auf zum BungeeCord übermittelt und dort allen Spielern im Netzwerk gesendet.|
 |**/scc channel &lt;Channel&gt;**||
 |**/scc channelgui**||
 |**/scc ignore &lt;Spielernamen&gt;**||
