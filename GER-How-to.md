@@ -91,16 +91,20 @@ Die ist sehr viel machbar. Konkret folgt es meist immer einem Schema.
 Meist gibt es einen Anfang, Mittelteil und Ende.
 Anfang und Ende definieren den Replacer. Aka welcher hier gemeint ist. Der Mittelteil definiert denn den Inhalt.
 Hier mal ein paar Beispiele:
-|Funktion|ChatInput|Was rauskommt|
-|---------|--------|----------|
-||||
-||||
-||||
-||||
+|Funktion|ChatInput|Was rauskommt|Anmerkung|
+|---------|---------|---------|---------|
+|Vorgeschlagener Befehl|cmd/warp+spawn+Avankziar|&7[&fClickCmd: warp spawn&7] (mit dem Klickbefehl /**warp spawn** und einem Hover)|Das + ist ein Platzhalter bei dem Befehl um zu signalisieren, dass hier eigentliche ein ' ' Leerzeichen hinkommt.|
+|Sofort ausgeführter Befehl|cmd//warp+spawn+Avankziar|&7[&fClickCmd: warp spawn&7] (mit dem Klickbefehl /**warp spawn** und einem Hover)|Achtung, der Befehl wird nicht in die ChatZeile vom Spieler gelegt, sondern direkt nach dem Klicken ausgeführt.|
+|Item|<item:UltraHacke>|**Hier wird der Name des Items kommen. Wenn das Item keinen hat, kommt hier das Material.**|Funktioniert nur, wenn man ein Item in **/scc item** eingestellt hat und es mit **/scc item rename** das in **UltraHacke** umbenannt haben.|
+|Buch||||
+|Emoji||||
+|Erwähnung||||
+|Position||||
+|Neue Zeile||||
 ```
 ChatReplacer:
   Command:
-    RunCommandStart: cmd|/ 
+    RunCommandStart: cmd// 
     SuggestCommandStart: cmd/
     CommandStartReplacer: '&7[&fClickCmd: '
     CommandEndReplacer: '&7]'
