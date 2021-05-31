@@ -36,38 +36,38 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/scc pc channels &lt;Channelnamen&gt;**|Zeigt alle permanenten Channels an mit Infobefehl.|BungeeCord & Spigot|
 |**/scc pc chatcolor &lt;Channelnamen&gt; &lt;ChatColor&gt;**|Ändert die Basisfarbe des permanenten Channels|BungeeCord & Spigot|
 |**/scc pc create &lt;Channelnamen&gt; [Passwort]**|Erstellt einen permanenten Channel optional mit Passwort.|BungeeCord & Spigot|
-|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**|Löscht den|BungeeCord & Spigot|
-|**/scc pc info &lt;Channelnamen&gt;**||BungeeCord & Spigot|
-|**/scc pc inherit &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc pc invite &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc pc join &lt;Channelnamen&gt; [Passwort]**||BungeeCord & Spigot|
-|**/scc pc kick &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc pc leave &lt;Channelnamen&gt; [bestätigen]**||BungeeCord & Spigot|
-|**/scc pc namecolor &lt;Channelnamen&gt; &lt;ColorCode&gt;**||BungeeCord & Spigot|
-|**/scc pc player &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc pc rename &lt;Channelnamen&gt; &lt;Neuer Name&gt;**||BungeeCord & Spigot|
-|**/scc pc symbol &lt;Channelnamen&gt; &lt;Symbol&gt;**||BungeeCord & Spigot|
-|**/scc pc unban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc pc vice &lt;Channelnamen&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc pc delete &lt;Channelnamen&gt; [bestätigen]**|Löscht den PC.|BungeeCord & Spigot|
+|**/scc pc info &lt;Channelnamen&gt;**|Informationsausgabe für den PC.|BungeeCord & Spigot|
+|**/scc pc inherit &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Lässt den PC erben.|BungeeCord & Spigot|
+|**/scc pc invite &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Lädt einen Spieler zum PC ein.|BungeeCord & Spigot|
+|**/scc pc join &lt;Channelnamen&gt; [Passwort]**|Joint einem PC.|BungeeCord & Spigot|
+|**/scc pc kick &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Kickt einen Spieler vom PC.|BungeeCord & Spigot|
+|**/scc pc leave &lt;Channelnamen&gt; [bestätigen]**|Verlässt den PC.|BungeeCord & Spigot|
+|**/scc pc namecolor &lt;Channelnamen&gt; &lt;ColorCode&gt;**|Ändert die Farbe des Namen des PC.|BungeeCord & Spigot|
+|**/scc pc player &lt;Spielernamen&gt;**|Zeigt alle PC des Spielers an.|BungeeCord & Spigot|
+|**/scc pc rename &lt;Channelnamen&gt; &lt;Neuer Name&gt;**|Benennt den PC um.|BungeeCord & Spigot|
+|**/scc pc symbol &lt;Channelnamen&gt; &lt;Symbol&gt;**|Ändert das Zugangssymbol des PC. Das eigentliche Symbol für Permanente Channels muss trotzdem davor geschrieben werden.|BungeeCord & Spigot|
+|**/scc pc unban &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Entbannt den Spieler im PC sodass er wieder joinen kann.|BungeeCord & Spigot|
+|**/scc pc vice &lt;Channelnamen&gt; &lt;Spielernamen&gt;**|Befördert einen Spieler zum Vize oder degradiert ihn.|BungeeCord & Spigot|
 ||||
 |**/scc tc**|Zwischenbefehl|BungeeCord & Spigot|
-|**/scc tc ban &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc tc changepassword &lt;Passwort&gt;**||BungeeCord & Spigot|
-|**/scc tc create &lt;Channelnamen&gt;**||BungeeCord & Spigot|
-|**/scc tc info**||BungeeCord & Spigot|
-|**/scc tc invite &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc tc join &lt;Channelnamen&gt;**||BungeeCord & Spigot|
-|**/scc tc kick &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/scc tc leave**||BungeeCord & Spigot|
-|**/scc tc unban &lt;Spielernamen&gt;**||BungeeCord & Spigot|
+|**/scc tc ban &lt;Spielernamen&gt;**|Bannt einen Spieler vom TC.|BungeeCord & Spigot|
+|**/scc tc changepassword &lt;Passwort&gt;**|Ändert das Passwort vom TC.|BungeeCord & Spigot|
+|**/scc tc create &lt;Channelnamen&gt;**|Erstellt einen TC.|BungeeCord & Spigot|
+|**/scc tc info**|Gibt alle Infos vom TC.|BungeeCord & Spigot|
+|**/scc tc invite &lt;Spielernamen&gt;**|Lädt einen Spieler zum temporören Channel ein.|BungeeCord & Spigot|
+|**/scc tc join &lt;Channelnamen&gt;**|Betritt den temporären Channel.|BungeeCord & Spigot|
+|**/scc tc kick &lt;Spielernamen&gt;**|Kickt den Spieler vom TC.|BungeeCord & Spigot|
+|**/scc tc leave**|Verlässt den TC.|BungeeCord & Spigot|
+|**/scc tc unban &lt;Spielernamen&gt;**|Entbannt den Spieler vom TC, sodass er wieder joinen kann.|BungeeCord & Spigot|
 ||||
-|**/msg &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
-|**/re &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
-|**/r &lt;Nachricht...&gt;**||BungeeCord & Spigot|
-|**/w &lt;Spielernamen&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
-|**/clch**||BungeeCord & Spigot|
+|**/msg &lt;Spielernamen&gt; &lt;Nachricht...&gt;**|Schreibt einem Spieler eine Nachricht. Alle Spieler die Online sind, sind tabbar.|BungeeCord & Spigot|
+|**/re &lt;Spielernamen&gt; &lt;Nachricht...&gt;**|Schreibt einem Spieler eine Nachricht. Alle Spieler die mit einem selbst schon geschrieben haben sind tabbar.|BungeeCord & Spigot|
+|**/r &lt;Nachricht...&gt;**|Schreibt dem Spieler, der dir zuletzt einen Nachricht geschrieben hat.|BungeeCord & Spigot|
+|**/w &lt;Spielernamen&gt; &lt;Nachricht...&gt;**|Dedizierter Befehl für die Console um Spieler anzuschreiben. Wenn eine Spigotconsole diesen Befehl ausführt UND Bungeecord angeschaltet ist, wird die Nachricht auf Bungeecord hochgeladen und dort dem Spieler auf dem gesamten Netzwerk gesendet.|BungeeCord & Spigot|
+|**/clch**|**Missing**|BungeeCord & Spigot|
 ||||
-|**/mail**||BungeeCord & Spigot|
-|**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**||BungeeCord & Spigot|
-|**/mail read &lt;ID&gt;**||BungeeCord & Spigot|
-|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**||BungeeCord & Spigot|
+|**/mail**|Zeigt alle ungelesenen Mails an.|BungeeCord & Spigot|
+|**/mail lastmails &lt;Seitenzahl&gt; &lt;Spielernamen&gt;**|Zeigt die letzten Nachrichten an.|BungeeCord & Spigot|
+|**/mail read &lt;ID&gt;**|Liest die Mail.|BungeeCord & Spigot|
+|**/mail send &lt;Spielernamen (Mehrfache getrennt mit @)&gt; &lt;Betreff...&gt; &lt;Trennzeichen von der Config&gt; &lt;Nachricht...&gt;**|Sendet eine Mail. Bsp.: **/mail send Avankziar@Tragur@kuroinuki Dies hier ist der Betreff <|> Dies ist die Nachricht. &cFarben sowie alle Replacer des Chats sind möglich. Befehle, Item etc.**|BungeeCord & Spigot|
