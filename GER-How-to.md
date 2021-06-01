@@ -81,6 +81,8 @@ TemporaryChannel:
 ```
 Mute:
   SendGlobal: true //Soll, wenn jemand gemutet wird, das Global ausgestrahlt wird.
+MsgSoundUsage: true //Ob die Soundausgabe global ausgestellt sein?
+JoinMessageDefaultValue: true //Definiert ob zu Beginn die Join und Leaves Nachrichten die Spieler sehen und deaktiviert oder aktivieren müssen.
 CleanUp:
   RunAutomaticByRestart: true //Soll das Cleanup überhaupt ausgeführt werden?
   DeletePlayerWhichJoinIsOlderThanDays: 120 //Wie lange muss ein Spieler nicht gejoint sein, damit seine Daten gelöscht werden sollen.
@@ -99,7 +101,7 @@ Hier mal ein paar Beispiele:
 |Buch|<book:Regelwerk>|**Hier wird der Name des Buches kommen.**|Funktioniert nur, wenn man ein signierte Buch in **/scc item** eingestellt hat und es mit **/scc item rename** das in **Regelwerk** umbenannt haben.|
 |Emoji|Startteil von Emoji, pfadangabe in emoji.yml(bespielsweise: umbrella) und Endteil von Emoji|☂|Da jeder Server sehr wahrscheinlich seine eigenen emojis nutzen will, habe ich nur eins vorgelegt. Mehr dazu unter Emojis.|
 |Erwähnung|@@Avankziar|&4Avankziar (sowie wenn erlaubt einen Sound)|/|
-|Position|&lt;pos&gt;**|&7[&9%server% &dWeltenname &eX-Wert Y-Wert Z-Wert&7]|/|
+|Position|&lt;pos&gt;|&7[&9%server% &dWeltenname &eX-Wert Y-Wert Z-Wert&7]|/|
 |Neue Zeile|~ ! ~ (Ohne Leerzeichen)|(Eine Neue Zeile wird angebrochen.|/|
 ```
 Bedenkt vor und hinter Funktion muss ein Leerzeichen sein.
@@ -146,30 +148,30 @@ Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen 
 |Permission Pfad|Beschreibung|
 |---------|---------|
 |Bypass.Color.Channel|Die einfache Permission um Farben in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.|
-|Bypass.Color.Bypass||
+|Bypass.Color.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Item.Channel|Die einfache Permission um Item in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Item.Bypass||
+|Bypass.Item.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Book.Channel|Die einfache Permission um Book in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Book.Bypass||
+|Bypass.Book.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.RunCommand.Channel|Die einfache Permission um RunCommands in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.RunCommand.Bypass||
+|Bypass.RunCommand.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.SuggestCommand.Channel|Die einfache Permission um SuggestCommand in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.SuggestCommand.Bypass||
+|Bypass.SuggestCommand.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Website.Channel|Die einfache Permission um Webseite in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Website.Bypass||
+|Bypass.Website.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Emoji.Channel|Die einfache Permission um Emoji in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Emoji.Bypass||
+|Bypass.Emoji.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Mention.Channel|Die einfache Permission um Erwähnungen in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Mention.Bypass||
+|Bypass.Mention.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
 |Bypass.Position.Channel|Die einfache Permission um Positionen in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
-|Bypass.Position.Bypass||
-|Bypass.Sound.Channel||
-|Bypass.Ignore||
-|Bypass.OfflineChannel||
-|Bypass.PermanentChannel||
-|Bypass.BookOther||
-|Bypass.Mail.ReadOther||
-|Custom.ItemReplacerStorage||
+|Bypass.Position.Bypass|Die Permission um den Channel zum Umgehen um trotzdem es zu nutzten.|
+|Bypass.Sound.Channel|Die einfache Permission um den Sound bei Erwähnungen zu hören.|
+|Bypass.Ignore|Bypass um Spieler, welche einen ignorieren trotzdem anschreiben zu können.|
+|Bypass.OfflineChannel|Bypass um Spieler, welche die Privatnachrichten deaktiviert haben, trotzdem anschreiben zu können.|
+|Bypass.PermanentChannel|Bypass bei PC Befehlen, wie info, delete und player.|
+|Bypass.BookOther|Ermöglich Bücher zu lesen, die andere Spieler eingestellt haben.|
+|Bypass.Mail.ReadOther|Ermöglich Mails anderer Spieler zu lesen.|
+|Custom.ItemReplacerStorage|Am Ender der Permission muss eine Zahl, welche bestimmt, wieviele InventarZeilen (9*x) der Spieler an Items einstellen darf.|
 # Sprache
 # ChatTitle
 # Channels
