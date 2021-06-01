@@ -180,3 +180,4 @@ Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen 
 # Gui
 # PrivateChannel
 Farben und so
+# Items
