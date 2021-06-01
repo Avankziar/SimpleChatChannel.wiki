@@ -99,8 +99,8 @@ Hier mal ein paar Beispiele:
 |Buch|<book:Regelwerk>|**Hier wird der Name des Buches kommen.**|Funktioniert nur, wenn man ein signierte Buch in **/scc item** eingestellt hat und es mit **/scc item rename** das in **Regelwerk** umbenannt haben.|
 |Emoji|Startteil von Emoji, pfadangabe in emoji.yml(bespielsweise: umbrella) und Endteil von Emoji|☂|Da jeder Server sehr wahrscheinlich seine eigenen emojis nutzen will, habe ich nur eins vorgelegt. Mehr dazu unter Emojis.|
 |Erwähnung|@@Avankziar|&4Avankziar (sowie wenn erlaubt einen Sound)|/|
-|Position|<pos>|&7[&9%server% &dWeltenname &eX-Wert Y-Wert Z-Wert&7]|/|
-|Neue Zeile| ~!~ |(Eine Neue Zeile wird angebrochen.|/|
+|Position|<pre><pos></pre>|&7[&9%server% &dWeltenname &eX-Wert Y-Wert Z-Wert&7]|/|
+|Neue Zeile|<pre>~!~</pre>|(Eine Neue Zeile wird angebrochen.|/|
 ```
 Bedenkt vor und hinter Funktion muss ein Leerzeichen sein.
 ChatReplacer:
