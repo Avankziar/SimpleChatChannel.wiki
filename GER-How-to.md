@@ -53,7 +53,7 @@ Mail:
   UseChannelForMessageParser: Global //Der "Channel", in welche die Mail mit formatiert werden.
   ConsoleReplacerInSendedMails: Console //Der Name der Console, falls die Console Mails schreibt.
   CCSeperator: '@' //Der CC Seperator, aka wenn man mehreren Spieler schreiben möchte, wie Avankziar@Tragur@kuroinuki etc.
-  SubjectMessageSeperator: <|> //Der Seperator zwischen Betreff und der eigentlichen Nachricht.
+  SubjectMessageSeperator: <> //Der Seperator zwischen Betreff und der eigentlichen Nachricht.
 ```
 ## Vordefinierte Channels
 ```
