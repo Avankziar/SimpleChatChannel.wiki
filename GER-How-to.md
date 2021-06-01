@@ -145,18 +145,31 @@ GuiList: //Do not touchy
 Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen sind selbsterklärend und befinden sich wie die extra Permission in der commands.yml.
 |Permission Pfad|Beschreibung|
 |---------|---------|
-|Bypass.Color.Channel||
+|Bypass.Color.Channel|Die einfache Permission um Farben in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.|
 |Bypass.Color.Bypass||
-|Bypass.Item.Channel||
+|Bypass.Item.Channel|Die einfache Permission um Item in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
 |Bypass.Item.Bypass||
-|Bypass.Book.Channel||
+|Bypass.Book.Channel|Die einfache Permission um Book in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
 |Bypass.Book.Bypass||
-|Bypass.RunCommand.Channel||
+|Bypass.RunCommand.Channel|Die einfache Permission um RunCommands in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
 |Bypass.RunCommand.Bypass||
-|Bypass.SuggestCommand.Channel||
+|Bypass.SuggestCommand.Channel|Die einfache Permission um SuggestCommand in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
 |Bypass.SuggestCommand.Bypass||
-|Bypass.Website.Channel||
-|Bypass.||
+|Bypass.Website.Channel|Die einfache Permission um Webseite in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
+|Bypass.Website.Bypass||
+|Bypass.Emoji.Channel|Die einfache Permission um Emoji in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
+|Bypass.Emoji.Bypass||
+|Bypass.Mention.Channel|Die einfache Permission um Erwähnungen in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
+|Bypass.Mention.Bypass||
+|Bypass.Position.Channel|Die einfache Permission um Positionen in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.||
+|Bypass.Position.Bypass||
+|Bypass.Sound.Channel||
+|Bypass.Ignore||
+|Bypass.OfflineChannel||
+|Bypass.PermanentChannel||
+|Bypass.BookOther||
+|Bypass.Mail.ReadOther||
+|Custom.ItemReplacerStorage||
 # Sprache
 # ChatTitle
 # Channels
