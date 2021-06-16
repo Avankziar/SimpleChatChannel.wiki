@@ -89,9 +89,9 @@ CleanUp:
   DeleteReadedMailWhichIsOlderThanDays: 120 //Wie alt muss eine gelesene Mail sein, damit diese gelöscht wird.
 ```
 ## ChatReplacer
-Die ist sehr viel machbar. Konkret folgt es meist immer einem Schema.
+Hier ist sehr viel machbar. Konkret folgt es meist immer einem Schema.
 Meist gibt es einen Anfang, Mittelteil und Ende.
-Anfang und Ende definieren den Replacer. Aka welcher hier gemeint ist. Der Mittelteil definiert denn den Inhalt.
+Anfang und Ende definieren den Replacer. Aka welcher hier gemeint ist. Der Mittelteil definiert dann den Inhalt.
 Hier mal ein paar Beispiele:
 |Funktion|ChatInput|Was rauskommt|Anmerkung|
 |---------|---------|---------|---------|
@@ -173,8 +173,14 @@ Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen 
 |Bypass.Mail.ReadOther|Ermöglich Mails anderer Spieler zu lesen.|
 |Custom.ItemReplacerStorage|Am Ender der Permission muss eine Zahl, welche bestimmt, wieviele InventarZeilen (9*x) der Spieler an Items einstellen darf.|
 # Sprache
+Das Plugin unterstützt ~ 500 eigene Sprachen. Jedoch nur Englisch und Deutsch sind von Anfang an dabei. Den Rest könnt Ihr hier sehen:
+![](https://user-images.githubusercontent.com/48923414/103370012-fab64d80-4acb-11eb-9b3f-3e7a133d0e4c.JPG)
 # ChatTitle
+Ein Chattitel ist eine schönere Umschreibung für Pre- und Suffixe. Anderes wie in den älteren Versionen können sie nun komplett dynamisch erstellt werden.
+Dabei haben diese neben dem Ingame Display auch Hover und ClickEvent sowie Permission, um diesen Chattitle zu erhalten und das Gewicht.
+Dabei ist das Gewicht im Bezug zu den anderen Chattitles. Je höher, umso eher wird es beim Replacer für das höchste Prefix oder Suffix genommen.
 # Channels
+## MessageParser
 # Emoji
 # Wordfilter
 # Gui
