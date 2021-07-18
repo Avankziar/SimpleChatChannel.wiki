@@ -97,8 +97,8 @@ Hier mal ein paar Beispiele:
 |---------|---------|---------|---------|
 |Vorgeschlagener Befehl|cmd/warp+spawn+Avankziar|&7[&fClickCmd: warp spawn&7] (mit dem Klickbefehl /**warp spawn** und einem Hover)|Das + ist ein Platzhalter bei dem Befehl um zu signalisieren, dass hier eigentliche ein ' ' Leerzeichen hinkommt.|
 |Sofort ausgeführter Befehl|cmd//warp+spawn+Avankziar|&7[&fClickCmd: warp spawn&7] (mit dem Klickbefehl /**warp spawn** und einem Hover)|Achtung, der Befehl wird nicht in die ChatZeile vom Spieler gelegt, sondern direkt nach dem Klicken ausgeführt.|
-|Item|<item:UltraHacke>|**Hier wird der Name des Items kommen. Wenn das Item keinen hat, kommt hier das Material.**|Funktioniert nur, wenn man ein Item in **/scc item** eingestellt hat und es mit **/scc item rename** das in **UltraHacke** umbenannt haben.|
-|Buch|<book:Regelwerk>|**Hier wird der Name des Buches kommen.**|Funktioniert nur, wenn man ein signierte Buch in **/scc item** eingestellt hat und es mit **/scc item rename** das in **Regelwerk** umbenannt haben.|
+|Item|&lt;item:UltraHacke&gt;|**Hier wird der Name des Items kommen. Wenn das Item keinen hat, kommt hier das Material.**|Funktioniert nur, wenn man ein Item in **/scc item** eingestellt hat und es mit **/scc item rename** das in **UltraHacke** umbenannt haben.|
+|Buch|&lt;book:Regelwerk&gt;|**Hier wird der Name des Buches kommen.**|Funktioniert nur, wenn man ein signierte Buch in **/scc item** eingestellt hat und es mit **/scc item rename** das in **Regelwerk** umbenannt haben.|
 |Emoji|Startteil von Emoji, pfadangabe in emoji.yml(bespielsweise: umbrella) und Endteil von Emoji|☂|Da jeder Server sehr wahrscheinlich seine eigenen emojis nutzen will, habe ich nur eins vorgelegt. Mehr dazu unter Emojis.|
 |Erwähnung|@@Avankziar|&4Avankziar (sowie wenn erlaubt einen Sound)|/|
 |Position|&lt;pos&gt;|&7[&9%server% &dWeltenname &eX-Wert Y-Wert Z-Wert&7]|/|
