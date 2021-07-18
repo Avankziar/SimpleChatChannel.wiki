@@ -1,3 +1,5 @@
+Anmerkung: Wenn von Farbcode gesprochen wird, bedeutet das den alten Farbcode "&x" und den neuen Hexcode "&#000000".
+
 # Plugin
 Stand 31.05.2021
 plugin.yml
@@ -176,10 +178,59 @@ Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen 
 Das Plugin unterstützt ~ 500 eigene Sprachen. Jedoch nur Englisch und Deutsch sind von Anfang an dabei. Den Rest könnt Ihr hier sehen:
 ![](https://user-images.githubusercontent.com/48923414/103370012-fab64d80-4acb-11eb-9b3f-3e7a133d0e4c.JPG)
 # ChatTitle
-Ein Chattitel ist eine schönere Umschreibung für Pre- und Suffixe. Anderes wie in den älteren Versionen können sie nun komplett dynamisch erstellt werden.
-Dabei haben diese neben dem Ingame Display auch Hover und ClickEvent sowie Permission, um diesen Chattitle zu erhalten und das Gewicht.
-Dabei ist das Gewicht im Bezug zu den anderen Chattitles. Je höher, umso eher wird es beim Replacer für das höchste Prefix oder Suffix genommen.
+Ein Chattitel ist eine schönere Umschreibung für Pre- und Suffixe. Anderes wie in den älteren Versionen können sie nun komplett dynamisch erstellt werden.<br>
+Die Eigenschaften von ChatTitle sind wie folgt:
+|Eigenschaft/Pfad|Erwarteter Wert|Beschreibung|
+|------------|------------|------------|
+|UniqueIdentifierName|String|Interne Definierung|
+|IsPrefix|Boolean|true für Prefix, false für Suffix|
+|InChatName|Text|Der Volltext des ChatTitle mit Farbcode etc.|
+|InChatColorCode|Text|Der Farbcode, der für den ChatTitle steht.|
+|SuggestCommand|Text|Der Text, welcher als Vorschlag in der ChatZeile erscheinen soll, wenn man auf den ChatTitle klicken soll. Muss nicht unbedingt ein Befehl sein.|
+|Hover|Text|Der Text, welcher als Hover erscheinen soll, wenn man mit der Maus über den ChatTitle fährt aber nicht klickt.|
+|Permission|Text|Die Permission, welches definiert, welcher Spieler diesen ChatTitle hat.|
+|Weight|Integer/Ganzzahl|Das Gewicht des ChatTitle. Bestimmt, in welche Reihenfolge die ChatTitle angezeigt werden. Dabei ist der ChatTitle mit dem höchsten Gewicht immer zuerst genannt.|
+Beim ChatTitle sind alle Eigenschaften wichtig, bedeutet, alle müssen angegeben werden damit der ChatTitle geladen werden kann.<br>
+Beim Starten des Servers kann eingesehen werden, falls ein ChatTitle nicht geladen werden konnte, weil sich dort ein Fehler eingeschleust hat.
 # Channels
+Channels definierten den virtuellen Raum, wo man drin schreibt. sie können in der channels.yml definiert werden. Anders wie in älteren Versionen können sie nun dynamisch erstellt werden.<br>
+Die Eigenschaft von Channels sind wie folgt:<br>
+*Wichtiger Wert beschreibt, dass dieser Wert immer angegeben werden muss.*
+|Eigenschaft/Pfad|Erwarteter Wert|Wichtiger Wert|Beschreibung|
+|------------|------------|------------|------------|
+|UniqueIdentifierName|Text|||
+|Symbol|Text|||
+|InChatName|Text|||
+|InChatColorMessage|Text|||
+|Permission|Text|||
+|JoinPart|Text|||
+|ChatFormat|Text als Format|||
+|UseSpecificServer|Boolean|||
+|UseSpecificsWorld|Boolean|||
+|UseBlockRadius|Integer/Ganzzahl|||
+|MinimumTimeBetweenMessages|Long/Ganzzahl|||
+|MinimumTimeBetweenSameMessages|Long/Ganzzahl|||
+|PercentOfSimiliarityOrLess|Double/Fließpunktzahl|||
+|TimeColor|Text|||
+|PlayernameCustomColor|Text|||
+|OtherPlayernameCustomColor|Text|||
+|SeperatorBetweenPrefix|Text|||
+|SeperatorBetweenSuffix|Text|||
+|MentionSound|Enum als Text|||
+|ServerConverter|Text als Format|||
+|WorldConverter|Text als Format|||
+|UseColor|Boolean|||
+|UseItemReplacer|Boolean|||
+|UseBookReplacer|Boolean|||
+|UseRunCommandReplacer|Boolean|||
+|UseSuggestCommandReplacer|Boolean|||
+|UseWebsiteReplacer|Boolean|||
+|UseEmojiReplacer|Boolean|||
+|UseMentionReplacer|Boolean|||
+|UsePositionReplacer|Boolean|||
+Anmerkung: Der *NULL*-Channel definiert den Channel, welcher kein Eingangssymbol benötigt. Es kann logischerweise nur einen geben, der so definiert wird.<br>
+Anmerkung: Es sind IMMER 3 Channel (Privat, Permanent und Temporär) vordefiniert. Fast alle Werte lassen sich von diesen dreien verändern. Die Ausnahme bildet das Symbol. Permanent und Temporäre können nicht **NULL** sein. Sollte das eingebaut wird, wird auf die default Symbole zurückgeswitcht. Beim Privaten wird das Symbol grundsätzlich ignoriert, da ein Befehl benutzt wird. Dazu ist im Privaten IMMER das Booean des *Mention*, also der Erwähnung ausgestellt.<br>
+Anmerkungen: Wie man Chatreplacer nutzt, kann man im gleichnamigen Abschnitt nachlesen.
 ## MessageParser
 # Emoji
 # Wordfilter
