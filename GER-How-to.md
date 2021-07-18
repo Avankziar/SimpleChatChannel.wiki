@@ -190,6 +190,7 @@ Die Eigenschaften von ChatTitle sind wie folgt:
 |Hover|Text|Der Text, welcher als Hover erscheinen soll, wenn man mit der Maus über den ChatTitle fährt aber nicht klickt.|
 |Permission|Text|Die Permission, welches definiert, welcher Spieler diesen ChatTitle hat.|
 |Weight|Integer/Ganzzahl|Das Gewicht des ChatTitle. Bestimmt, in welche Reihenfolge die ChatTitle angezeigt werden. Dabei ist der ChatTitle mit dem höchsten Gewicht immer zuerst genannt.|
+
 Beim ChatTitle sind alle Eigenschaften wichtig, bedeutet, alle müssen angegeben werden damit der ChatTitle geladen werden kann.<br>
 Beim Starten des Servers kann eingesehen werden, falls ein ChatTitle nicht geladen werden konnte, weil sich dort ein Fehler eingeschleust hat.
 # Channels
@@ -228,6 +229,7 @@ Die Eigenschaft von Channels sind wie folgt:<br>
 |UseEmojiReplacer|Boolean|||
 |UseMentionReplacer|Boolean|||
 |UsePositionReplacer|Boolean|||
+
 Anmerkung: Der *NULL*-Channel definiert den Channel, welcher kein Eingangssymbol benötigt. Es kann logischerweise nur einen geben, der so definiert wird.<br>
 Anmerkung: Es sind IMMER 3 Channel (Privat, Permanent und Temporär) vordefiniert. Fast alle Werte lassen sich von diesen dreien verändern. Die Ausnahme bildet das Symbol. Permanent und Temporäre können nicht **NULL** sein. Sollte das eingebaut wird, wird auf die default Symbole zurückgeswitcht. Beim Privaten wird das Symbol grundsätzlich ignoriert, da ein Befehl benutzt wird. Dazu ist im Privaten IMMER das Booean des *Mention*, also der Erwähnung ausgestellt.<br>
 Anmerkungen: Wie man Chatreplacer nutzt, kann man im gleichnamigen Abschnitt nachlesen.
