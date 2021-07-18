@@ -199,40 +199,41 @@ Die Eigenschaft von Channels sind wie folgt:<br>
 *Wichtiger Wert beschreibt, dass dieser Wert immer angegeben werden muss.*
 |Eigenschaft/Pfad|Erwarteter Wert|Wichtiger Wert|Beschreibung|
 |------------|------------|------------|------------|
-|UniqueIdentifierName|Text|||
-|Symbol|Text|||
-|InChatName|Text|||
-|InChatColorMessage|Text|||
-|Permission|Text|||
-|JoinPart|Text|||
-|ChatFormat|Text als Format|||
-|UseSpecificServer|Boolean|||
-|UseSpecificsWorld|Boolean|||
-|UseBlockRadius|Integer/Ganzzahl|||
-|MinimumTimeBetweenMessages|Long/Ganzzahl|||
-|MinimumTimeBetweenSameMessages|Long/Ganzzahl|||
-|PercentOfSimiliarityOrLess|Double/Fließpunktzahl|||
-|TimeColor|Text|||
-|PlayernameCustomColor|Text|||
-|OtherPlayernameCustomColor|Text|||
-|SeperatorBetweenPrefix|Text|||
-|SeperatorBetweenSuffix|Text|||
-|MentionSound|Enum als Text|||
-|ServerConverter|Text als Format|||
-|WorldConverter|Text als Format|||
-|UseColor|Boolean|||
-|UseItemReplacer|Boolean|||
-|UseBookReplacer|Boolean|||
-|UseRunCommandReplacer|Boolean|||
-|UseSuggestCommandReplacer|Boolean|||
-|UseWebsiteReplacer|Boolean|||
-|UseEmojiReplacer|Boolean|||
-|UseMentionReplacer|Boolean|||
-|UsePositionReplacer|Boolean|||
+|UniqueIdentifierName|Text|Ja|Interne Definierung|
+|Symbol|Text|Ja|Eingangssymbol|
+|InChatName|Text|Ja|Ingame Chat Name, VollText mit Farbcode|
+|InChatColorMessage|Text|Ja|Ingame Chat Farbcode, welcher für die Nachrichten benutzt wird, welche in diesem Channel gepostet wird.|
+|Permission|Text|Ja|Die Permission, damit man in den Channel schreiben kann. Bei jedem Join wird jeder Channel geprüft, ob die Rechte noch vorhanden sind. Falls nicht, wird der Zutritt widerrufen.|
+|JoinPart|Text|Ja|Der Teil, welches beim Joinen unter "Aktive Channels:" aufgezeigt wird.|
+|ChatFormat|Text als Format|Ja|Das generelle Formal, Aufbau, des Channels. Mehr dazu in ChatFormat.|
+|UseSpecificServer|Boolean|Nein|Wahrheitswert, welcher definiert, ob nur die Spieler, mit der Berechtigung, eine Nachricht lesen können, sofern sich der Absender auf dem gleichen Spigot Server befindet. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
+|UseSpecificsWorld|Boolean|Nein|Wahrweitswert, welcher definiert, ob nur die Spieler, mit der Berechtigung, einen Nachricht lesen könne, sofern sich der Absender auf der gleichen Welt befindet. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
+|UseBlockRadius|Integer/Ganzzahl|Nein|Definiert den Blockradius, sofern man die Berechtigung hat, dass man die Nachricht nur in einer Bestimmten Reichweite sehen kann. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
+|MinimumTimeBetweenMessages|Long/Ganzzahl|Nein|Zeit in Millisekunden, wie lange man zwischen seinen Nachrichten in diesem Channel Zeit lassen muss.|
+|MinimumTimeBetweenSameMessages|Long/Ganzzahl|Nein|Zeit in Millisekunden, wie lange man zwischen seinen gleichen Nachrichten, Aka Werbung etc., in diesem Channel Zeit lassen muss.|
+|PercentOfSimiliarityOrLess|Double/Fließpunktzahl|Nein|Ob Nachrichten "gleich" sind, bestimmt dieser Wert, in Prozent.|
+|TimeColor|Text|Nein||
+|PlayernameCustomColor|Text|Nein||
+|OtherPlayernameCustomColor|Text|Nein||
+|SeperatorBetweenPrefix|Text|Nein||
+|SeperatorBetweenSuffix|Text|Nein||
+|MentionSound|Enum als Text|Nein||
+|ServerConverter|Text als Format|Nein||
+|WorldConverter|Text als Format|Nein||
+|UseColor|Boolean|Nein||
+|UseItemReplacer|Boolean|Nein||
+|UseBookReplacer|Boolean|Nein||
+|UseRunCommandReplacer|Boolean|Nein||
+|UseSuggestCommandReplacer|Boolean|Nein||
+|UseWebsiteReplacer|Boolean|Nein||
+|UseEmojiReplacer|Boolean|Nein||
+|UseMentionReplacer|Boolean|Nein||
+|UsePositionReplacer|Boolean|Nein||
 
 Anmerkung: Der *NULL*-Channel definiert den Channel, welcher kein Eingangssymbol benötigt. Es kann logischerweise nur einen geben, der so definiert wird.<br>
 Anmerkung: Es sind IMMER 3 Channel (Privat, Permanent und Temporär) vordefiniert. Fast alle Werte lassen sich von diesen dreien verändern. Die Ausnahme bildet das Symbol. Permanent und Temporäre können nicht **NULL** sein. Sollte das eingebaut wird, wird auf die default Symbole zurückgeswitcht. Beim Privaten wird das Symbol grundsätzlich ignoriert, da ein Befehl benutzt wird. Dazu ist im Privaten IMMER das Booean des *Mention*, also der Erwähnung ausgestellt.<br>
 Anmerkungen: Wie man Chatreplacer nutzt, kann man im gleichnamigen Abschnitt nachlesen.
+## ChatFormat
 ## MessageParser
 # Emoji
 # Wordfilter
