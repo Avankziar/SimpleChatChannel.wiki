@@ -234,7 +234,7 @@ Anmerkung: Der *NULL*-Channel definiert den Channel, welcher kein Eingangssymbol
 Anmerkung: Es sind IMMER 3 Channel (Privat, Permanent und Temporär) vordefiniert. Fast alle Werte lassen sich von diesen dreien verändern. Die Ausnahme bildet das Symbol. Permanent und Temporäre können nicht **NULL** sein. Sollte das eingebaut wird, wird auf die default Symbole zurückgeswitcht. Beim Privaten wird das Symbol grundsätzlich ignoriert, da ein Befehl benutzt wird. Dazu ist im Privaten IMMER das Booean des *Mention*, also der Erwähnung ausgestellt.<br>
 Anmerkungen: Wie man Chatreplacer nutzt, kann man im gleichnamigen Abschnitt nachlesen.
 ## ChatFormat
-Das Chatformat bezeichnet die generelle Anordnung des Chats in diesem Channel. Dabei stellen die ChatFormatReplacer dar, wo welche Infomartionen angezeigt werden. Diese Replacer sind:
+Das Chatformat bezeichnet die generelle Anordnung des Chats in diesem Channel. Dabei stellen die ChatFormatReplacer dar, wo welche Infomartionen angezeigt werden. Diese Replacer sind:<br>
 *Anmerkung: Wenn im Replacer "other" vorkommt, bezeichnet es immer den Anderen Spieler in einem Privatgespräch. (Und auch nur dort funktioniert das)*
 |Replacer|Beschreibung|
 |----------|----------|
