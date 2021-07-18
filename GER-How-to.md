@@ -211,29 +211,65 @@ Die Eigenschaft von Channels sind wie folgt:<br>
 |UseBlockRadius|Integer/Ganzzahl|Nein|Definiert den Blockradius, sofern man die Berechtigung hat, dass man die Nachricht nur in einer Bestimmten Reichweite sehen kann. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
 |MinimumTimeBetweenMessages|Long/Ganzzahl|Nein|Zeit in Millisekunden, wie lange man zwischen seinen Nachrichten in diesem Channel Zeit lassen muss.|
 |MinimumTimeBetweenSameMessages|Long/Ganzzahl|Nein|Zeit in Millisekunden, wie lange man zwischen seinen gleichen Nachrichten, Aka Werbung etc., in diesem Channel Zeit lassen muss.|
-|PercentOfSimiliarityOrLess|Double/Fließpunktzahl|Nein|Ob Nachrichten "gleich" sind, bestimmt dieser Wert, in Prozent.|
-|TimeColor|Text|Nein||
-|PlayernameCustomColor|Text|Nein||
-|OtherPlayernameCustomColor|Text|Nein||
-|SeperatorBetweenPrefix|Text|Nein||
-|SeperatorBetweenSuffix|Text|Nein||
-|MentionSound|Enum als Text|Nein||
-|ServerConverter|Text als Format|Nein||
-|WorldConverter|Text als Format|Nein||
-|UseColor|Boolean|Nein||
-|UseItemReplacer|Boolean|Nein||
-|UseBookReplacer|Boolean|Nein||
-|UseRunCommandReplacer|Boolean|Nein||
-|UseSuggestCommandReplacer|Boolean|Nein||
-|UseWebsiteReplacer|Boolean|Nein||
-|UseEmojiReplacer|Boolean|Nein||
-|UseMentionReplacer|Boolean|Nein||
-|UsePositionReplacer|Boolean|Nein||
+|PercentOfSimiliarityOrLess|Double/Fließpunktzahl|Nein|Ob Nachrichten "gleich" sind, bestimmt dieser Wert, in Prozent. Dabei muss die Prozent der Gleichheit der Nachrichten kleiner oder gleich sein, als der angegebene Wert.|
+|TimeColor|Text|Nein|Der Farbcode für den ZeitReplacer.|
+|PlayernameCustomColor|Text|Nein|Ein Zusätzlicher Farbcoder für Spielernamen, wenn man nicht die Farbcodes der ChatTitle nehmen möchte.|
+|OtherPlayernameCustomColor|Text|Nein|Ein Zusätzlicher Farbcoder für Spielernamen, für den Angeschriebenen Spieler, wenn man nicht die Farbcodes der ChatTitle nehmen möchte.|
+|SeperatorBetweenPrefix|Text|Nein|Seperator Zeichen zwischen den einzelnen Prefixe.|
+|SeperatorBetweenSuffix|Text|Nein|Seperator Zeichen zwischen den einzelnen Suffixe.|
+|MentionSound|Enum als Text|Nein|Definiert, welcher Sound abgespielt werden soll, wenn man "Erwähnt" wird.|
+|ServerConverter|Text als Format|Nein|Format, welches definiert, wie ServerReplacer dargestellt werden sollen. Dabei ist das Format mit ; unterteilt. Der erste Wert ist die interne Bezeichnung für die Serverbezeichung. Da der Bungeecord keine interne Bezeichnung hat, wird dafür "proxy" genommen. Der zweite Wert stellt den Ingame Chat VollText dar. Der dritte Wert stellt den ClickEvent Text, welcher als Vorschlag in die ChatZeile gesetzt wird, wenn man auf den Server klickt. Der letzte Wert stellt den Hovertext dar, welcher erscheint, wenn man über den Ingame Chat Servernamen mit der Maus hovert.|
+|WorldConverter|Text als Format|Nein|Format, welches definiert, wie WeltenReplacer dargestellt werden sollen. Dabei ist das Format mit ; unterteilt. Der erste Wert ist die interne Bezeichnung für die Weltenbezeichung. Der zweite Wert stellt den Ingame Chat VollText dar. Der dritte Wert stellt den ClickEvent Text, welcher als Vorschlag in die ChatZeile gesetzt wird, wenn man auf die Welt klickt. Der letzte Wert stellt den Hovertext dar, welcher erscheint, wenn man über den Ingame Chat Weltennamen mit der Maus hovert.|
+|UseColor|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welche die einfache Farbrecht haben, dieses in diesem benutzen dürfen. Aka in anderen Farben schreiben dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseItemReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Itemdarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseBookReplacer|Boolean|Nein|Wahrheitswert, welcher definiert, ob Spieler, welche das einfach Buchdarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseRunCommandReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach SofortBefehldarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseSuggestCommandReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Vorgeschlagener Befehlsdarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseWebsiteReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Webseitendarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseEmojiReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Emojidarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UseMentionReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Ewähnungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
+|UsePositionReplacer|Boolean|Nein|Wahrheitswert, welcher definiert ob Spieler, welches das einfach Positiondarstellungsrecht haben, dieses in diesem benutzen dürfen. Die BypassPermission umgeht diesen Wahrheitswert.|
 
 Anmerkung: Der *NULL*-Channel definiert den Channel, welcher kein Eingangssymbol benötigt. Es kann logischerweise nur einen geben, der so definiert wird.<br>
 Anmerkung: Es sind IMMER 3 Channel (Privat, Permanent und Temporär) vordefiniert. Fast alle Werte lassen sich von diesen dreien verändern. Die Ausnahme bildet das Symbol. Permanent und Temporäre können nicht **NULL** sein. Sollte das eingebaut wird, wird auf die default Symbole zurückgeswitcht. Beim Privaten wird das Symbol grundsätzlich ignoriert, da ein Befehl benutzt wird. Dazu ist im Privaten IMMER das Booean des *Mention*, also der Erwähnung ausgestellt.<br>
 Anmerkungen: Wie man Chatreplacer nutzt, kann man im gleichnamigen Abschnitt nachlesen.
 ## ChatFormat
+Das Chatformat bezeichnet die generelle Anordnung des Chats in diesem Channel. Dabei stellen die ChatFormatReplacer dar, wo welche Infomartionen angezeigt werden. Diese Replacer sind:
+*Anmerkung: Wenn im Replacer "other" vorkommt, bezeichnet es immer den Anderen Spieler in einem Privatgespräch. (Und auch nur dort funktioniert das)*
+|Replacer|Beschreibung|
+|----------|----------|
+|%time%||
+|%times%||
+|%server%||
+|%other_server%||
+|%world%||
+|%other_world%||
+|%newline%||
+|||
+|%channel%||
+|%prefixhigh%||
+|%prefixall%||
+|%prefixlow%||
+|%playername%||
+|%playername_with_customcolor%||
+|%playername_with_prefixhighcolorcode%||
+|%playername_with_suffixhighcolorcode%||
+|%suffixhigh%||
+|%suffixall%||
+|%suffixlow%||
+|||
+|%other_prefixhigh%||
+|%other_prefixall%||
+|%other_prefixlow%||
+|%other_playername%||
+|%other_playername_with_customcolor%||
+|%other_playername_with_prefixhighcolorcode%||
+|%other_playername_with_suffixhighcolorcode%||
+|%other_suffixhigh%||
+|%other_suffixall%||
+|%other_suffixlow%||
+|||
+|%message%||
 ## MessageParser
 # Emoji
 # Wordfilter
