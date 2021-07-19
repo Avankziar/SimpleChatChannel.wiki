@@ -1,4 +1,4 @@
-Anmerkung: Wenn von Farbcode gesprochen wird, bedeutet das den alten Farbcode "&x" und den neuen Hexcode "&#000000".
+Anmerkung: Wenn von Farbcode gesprochen wird, bedeutet das den alten Farbcode "&x" und den neuen Hexcode "&#xxxxxx".
 
 # Plugin
 Stand 31.05.2021
@@ -246,34 +246,110 @@ Das Chatformat bezeichnet die generelle Anordnung des Chats in diesem Channel. D
 |%other_world%||
 |%newline%||
 |||
-|%channel%||
-|%prefixhigh%||
-|%prefixall%||
-|%prefixlow%||
-|%playername%||
-|%playername_with_customcolor%||
-|%playername_with_prefixhighcolorcode%||
-|%playername_with_suffixhighcolorcode%||
-|%suffixhigh%||
-|%suffixall%||
-|%suffixlow%||
+|%channel%|Erstellt ein Text mit dem IngameChatName, dazu ein informativer Hover und als ClickEvent das Symbol des Channels um direkt in dem Channel schreiben zu können.|
+|%prefixhigh%|Das höchste Prefix des Spieler.|
+|%prefixall%|Alle Prefix des Spielers sortiert vom höchsten zum niedrigsten. Diese werden durch den Seperator des Channels der Prefixe getrennt.|
+|%prefixlow%|Das niedrigste Prefix des Spielers.|
+|%playername%|Der Spielername ohne Farben oder anderes.|
+|%playername_with_customcolor%|Der Spielername mit der vordefinierten custom Farbe des Channels. (Aka nicht die "normale" Farbe des Channels)|
+|%playername_with_prefixhighcolorcode%|Der Spielername mit der Farbe des höchsten Prefix Hauptfarbe.|
+|%playername_with_suffixhighcolorcode%|Der Spielername mit der Farbe des höchsten Suffix Hauptfarbe.|
+|%suffixhigh%|Höchstes Suffix des Spielers.|
+|%suffixall%|Alle Suffix des Spielers sortiert vom höchsten zum niedrigsten. Diese werden durch den Seperator des Channels der Suffixe getrennt.|
+|%suffixlow%|Das niedrigste Suffix des Spielers.|
 |||
-|%other_prefixhigh%||
-|%other_prefixall%||
+|%other_prefixhigh%|Das höchste Prefix des Spieler.|
+|%other_prefixall%|Alle Prefix des Spielers sortiert vom höchsten zum niedrigsten. Diese werden durch den Seperator des Channels der Prefixe getrennt.|
 |%other_prefixlow%||
-|%other_playername%||
-|%other_playername_with_customcolor%||
-|%other_playername_with_prefixhighcolorcode%||
-|%other_playername_with_suffixhighcolorcode%||
-|%other_suffixhigh%||
-|%other_suffixall%||
-|%other_suffixlow%||
+|%other_playername%|Der Spielername ohne Farben oder anderes.|
+|%other_playername_with_customcolor%|Der Spielername mit der vordefinierten custom Farbe des Channels. (Aka nicht die "normale" Farbe des Channels)|
+|%other_playername_with_prefixhighcolorcode%|Der Spielername mit der Farbe des höchsten Prefix Hauptfarbe.|
+|%other_playername_with_suffixhighcolorcode%|Der Spielername mit der Farbe des höchsten Suffix Hauptfarbe.|
+|%other_suffixhigh%|Höchstes Suffix des Spielers.|
+|%other_suffixall%|Alle Suffix des Spielers sortiert vom höchsten zum niedrigsten. Diese werden durch den Seperator des Channels der Suffixe getrennt.|
+|%other_suffixlow%|Das niedrigste Suffix des Spielers.|
 |||
-|%message%||
-## MessageParser
-# Emoji
+|%message%|Replacer für die eigentliche Nachricht des Spielers. Es ist wegen der Lesbarkeit zu empfehlen, dieses am Ende des Chatformat zu packen.|
 # Wordfilter
+Der Wortfilter ist ein System um "böse oder nicht gewollte Wörter" abzublocken. Dazu ist eine seperate Datei vorhanden. Dort einfach die Wörter in die Liste eintragen.
 # Gui
-# PrivateChannel
-Farben und so
+## Channelgui
+Das Channelgui ist die Alternative um Channels virtualisiert ab und anzuschalten. Dabei muss im Gui Ordner die Datei so eingestellt werden, dass eure Channel, welche ich erschaffen habt, dort auch angezeigt werden.<br>
+Um grundlegend ein Channel in dieser Gui einzufügen, geht man wie folgt vor:<br>
+In diesem Beispiel gehen wir davon aus, dass wir einen *Event*-Channel erstellt haben. Dieser hat folgende Eigenschaften
+```
+event:
+  UniqueIdentifierName: Event
+  Symbol: '%'
+  InChatName: '&#86c0db[Event]'
+  InChatColorMessage: '&#86c0db'
+  Permission: scc.channels.event
+  JoinPart: '&3Event &7= &3%'
+  ChatFormat: '&7[%time%&7] %channel% %prefixhigh% %playername_with_prefixhighcolorcode%
+    %suffixhigh%&7: %message%'
+  UseSpecificServer: false
+  UseSpecificsWorld: false
+  UseBlockRadius: 0
+  MinimumTimeBetweenMessages: 500
+  MinimumTimeBetweenSameMessages: 1000
+  PercentOfSimiliarityOrLess: 75.0
+  TimeColor: '&7'
+  PlayernameCustomColor: '&e'
+  OtherPlayernameCustomColor: '&e'
+  SeperatorBetweenPrefix: ' '
+  SeperatorBetweenSuffix: ' '
+  MentionSound: ENTITY_WANDERING_TRADER_REAPPEARED
+  ServerConverter:
+  - proxy;&2BungeeCord;/warp spawn;&eDer Proxy ist der Verwalter aller Spigotserver.
+  - hub;&aHub;/warp hub;&eVom Hub kommst du zu alle~!~&eandere Server.
+  - wirtschaft;&cWirtschaft;/warp spawn;&eDer Spawn von &6Secret&1Craft
+  WorldConverter:
+  - spawn;&aSpawn;/warp spawn;&eVom Spawn kommst du zu alle~!~&eandere Server.
+  - nether;&cNether;/warp nether;&cDie Hölle
+  UseColor: false
+  UseItemReplacer: true
+  UseBookReplacer: true
+  UseRunCommandReplacer: true
+  UseSuggestCommandReplacer: true
+  UseWebsiteReplacer: true
+  UseEmojiReplacer: true
+  UseMentionReplacer: true
+  UsePositionReplacer: true
+```
+Um diesen nun in der Gui hinzuzufügen brauchen wir nur den *UniqueIdentifiereName*, welcher *Event* ist.
+Dann fügen wir in der Gui Datei es so hinzu:
+```
+CHANNELGUI_FUNCTION_Event:
+  NOLEVEL:
+    Name: '&#86c0dbEvent %boolean%'
+    Slot: 28
+    Material: BOOKSHELF
+    Amount: 1
+```
+Wichtig ist nur, dass der Slot nicht mehrfach vergeben ist und in dem obersten Pfad der *UniqueIdentifierName* steht.
+Jedoch sind dies nur die Grundwerte, es ist möglich, Lore/Beschreibung, [Itemflags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html), [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) und falls man als Material PLAYER_HEAD angibt, spezielle [Spielerköpfe](https://minecraft-heads.com/player-heads/miscellaneous/40579-github) anzugeben. Dazu dort auf der Webseite den Downloadlink kopieren und hier einfügen.<br>
+Hier mal ein erweitertes Beispiel:<br>
+```
+CHANNELGUI_FUNCTION_Event:
+  NOLEVEL:
+    Name: '&#86c0dbEvent %boolean%'
+    Slot: 28
+    Material: PLAYER_HEAD
+    Amount: 1
+    PlayerHeadTexture: 'http://textures.minecraft.net/texture/833e21a0832090d2d03b5154f5e8bf7fd766a6fef2c69acdbc64d3c03c1e01a4'
+    Lore:
+    - '&eDer Even-Channel,'
+    - '&ewo mal alles Bezüglich eines laufenden Events bespricht.'
+    Itemflag:
+   - HIDE_ATTRIBUTES
+   - HIDE_DESTROYS
+   - HIDE_POTION_EFFECTS
+   - HIDE_ENCHANTS
+   - HIDE_UNBREAKABLE
+   Enchantments:
+   - ARROW_DAMAGE;2
+   - ARROW_FIRE;1
+   - ARROW_INFINITE;1
+```
 # Items
+# Channel Examples
