@@ -360,6 +360,8 @@ Um den Item & BookReplacer nutzen zu können, muss man bestimmte Schritte einhal
 * Um alle eigenen Replacer einzusehen, gibt man **/scc item replacers** ein. Nun werden alle Replacers mit Hover (wie sie dann im Chat angezeigt werden) und ZugangsNamen/Id angegeben.
 * Möchtest du den ZugangsName/ID ändern, so suche dir den alten Namen/ID heraus und gebe ein **/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;** ein.
 * Fertig
+# Emoji
+Webseiten 
 # Channel Examples
 Es folgen einige Channel Beispiele mit Erklärung zum Zweck dieser.<br>
 **Lokal**<br>
