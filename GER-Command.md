@@ -22,7 +22,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |**/scc item**|Öffnet ein Menü, wo man Items für seine Replacer im Chat einstellen kann.|Spigot|
 |**/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;**|Benennt den Zugangsnamen für die Replacer um.|Spigot|
 |**/scc item replacer**|Zeigt alle Replacer an.|Spigot|
-|**/scc mute &lt;Spielername&gt; [Format: y:&lt;Zahl&gt;;M:&lt;Zahl&gt;;d:&lt;Zahl&gt;;H:&lt;Zahl&gt;;m:&lt;Zahl&gt; oder s:&lt;Zahl&gt; ... (Mehrfache Angaben möglich]**|Mutet einen Spieler. y = Jahre, M = Monate, d = Tage, H = Stunden, m = Minuten und s = Sekunden. Bsp.: y:|BungeeCord & Spigot|
+|**/scc mute &lt;Spielername&gt; [Format: y:&lt;Zahl&gt;;M:&lt;Zahl&gt;;d:&lt;Zahl&gt;;H:&lt;Zahl&gt;;m:&lt;Zahl&gt; oder s:&lt;Zahl&gt; ... (Mehrfache Angaben möglich]**|Mutet einen Spieler. y = Jahre, M = Monate, d = Tage, H = Stunden, m = Minuten und s = Sekunden. Bsp.: y:2 M:10 H:5 bedeutet, dass der Spieler für 2 Jahre, 10 Monate und 5 Stunden gemutete ist.|BungeeCord & Spigot|
 |**/scc unmute &lt;Spielernamen&gt;**|Entmutet einen Spieler|BungeeCord & Spigot|
 |**/scc option**|Zwischenbefehl|BungeeCord & Spigot|
 |**/scc option channel**|Aktiviert oder Deaktiviert die Nachricht beim Joinen, welche Aktivien Channels man hat.|BungeeCord & Spigot|
