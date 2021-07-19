@@ -361,7 +361,29 @@ Um den Item & BookReplacer nutzen zu können, muss man bestimmte Schritte einhal
 * Möchtest du den ZugangsName/ID ändern, so suche dir den alten Namen/ID heraus und gebe ein **/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;** ein.
 * Fertig
 # Emoji
-Webseiten 
+Da ich euch nicht irgendwelche Emojis vorsetzten wollte, habe ich nur ein Emoji eingebaut.<br>
+Hier folgt eine Auswahl an Emojis. Aber nicht alle emojis von diesen Webseiten funktionieren!
+* https://de.wikipedia.org/wiki/Unicodeblock_Mathematische_Operatoren
+* https://de.wikipedia.org/wiki/Unicodeblock_Verschiedene_technische_Zeichen
+* https://de.wikipedia.org/wiki/Unicodeblock_Symbole_für_Steuerzeichen Nur das letzte
+* https://de.wikipedia.org/wiki/Unicodeblock_Umschlossene_alphanumerische_Zeichen
+* https://de.wikipedia.org/wiki/Unicodeblock_Rahmenzeichnung
+* https://de.wikipedia.org/wiki/Unicodeblock_Blockelemente
+* https://de.wikipedia.org/wiki/Unicodeblock_Geometrische_Formen
+* https://de.wikipedia.org/wiki/Unicodeblock_Verschiedene_Symbole
+* https://de.wikipedia.org/wiki/Unicodeblock_Pfeile
+* https://de.wikipedia.org/wiki/Unicodeblock_Zus%C3%A4tzliche_Pfeile-A
+* https://de.wikipedia.org/wiki/Unicodeblock_Zus%C3%A4tzliche_Pfeile-B
+* https://de.wikipedia.org/wiki/Unicodeblock_Zus%C3%A4tzliche_Pfeile-C
+* https://de.wikipedia.org/wiki/Unicodeblock_CJK-Symbole_und_-Interpunktion
+* https://de.wikipedia.org/wiki/Unicodeblock_CJK-Kompatibilit%C3%A4tsformen
+* https://de.wikipedia.org/wiki/Unicodeblock_W%C3%A4hrungszeichen
+* https://de.wikipedia.org/wiki/Unicodeblock_I-Ging-Hexagramme
+* https://de.wikipedia.org/wiki/Unicodeblock_Zahlzeichen
+* https://de.wikipedia.org/wiki/Unicodeblock_Dingbats
+* https://www.weblog-deluxe.de/sonderzeichen-und-symbole-ascii-art-fur-second-life/
+* https://de.wikipedia.org/wiki/Unicodeblock_Umschlossene_alphanumerische_Zeichen
+* https://de.wikipedia.org/wiki/Unicodeblock_Zus%C3%A4tzliche_umschlossene_alphanumerische_Zeichen
 # Channel Examples
 Es folgen einige Channel Beispiele mit Erklärung zum Zweck dieser.<br>
 **Lokal**<br>
