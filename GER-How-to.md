@@ -352,4 +352,12 @@ CHANNELGUI_FUNCTION_Event:
    - ARROW_INFINITE;1
 ```
 # Items
+Um den Item & BookReplacer nutzen zu können, muss man bestimmte Schritte einhalten.
+* Zuerst nimmt man das gewünschte Item (Bei Bücher, muss dieses Signiert sein, damit man es lesen kann) ins Inventar.
+* Danach gibt man **/scc item** ein. Es öffnet sich ein Gui/Inventar, sofern man die Rechte besitzt.
+* Um ein Item zu deinen Replacern hinzuzufügen, klicke einfach auf das Item in dem Unteren Teil der Gui. (Dei eigentliches Inventar). Um ein Item aus denen Replacer zu löschen, klicke auf das Item im Oberen Teil.
+* Das Item wurde nun hinzugefügt. Es hat automatisch eine fortlaufende Nummer als ReplacerNamen bekommen. Bspw. Würde man das Item nun mit <item:1599> im Chat angezeigt bekommen.
+* Um alle eigenen Replacer einzusehen, gibt man **/scc item replacers** ein. Nun werden alle Replacers mit Hover (wie sie dann im Chat angezeigt werden) und ZugangsNamen/Id angegeben.
+* Möchtest du den ZugangsName/ID ändern, so suche dir den alten Namen/ID heraus und gebe ein **/scc item rename <Alter Name> <Neuer Name>** ein.
+* Fertig
 # Channel Examples
