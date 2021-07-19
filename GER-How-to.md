@@ -238,13 +238,13 @@ Das Chatformat bezeichnet die generelle Anordnung des Chats in diesem Channel. D
 *Anmerkung: Wenn im Replacer "other" vorkommt, bezeichnet es immer den Anderen Spieler in einem Privatgespräch. (Und auch nur dort funktioniert das)*
 |Replacer|Beschreibung|
 |----------|----------|
-|%time%||
-|%times%||
-|%server%||
-|%other_server%||
-|%world%||
-|%other_world%||
-|%newline%||
+|%time%|Die Zeit im Format *HH:mm*, als Stunden und Minuten.|
+|%times%|Die Serverzeit im Format *HH:mm:ss*, als Stunden, Minuten und Sekunden.|
+|%server%|Der Server, auf dem Spieler befindet. Dabei wird, falls ein ServerReplacer im Channel für diesen Server existiert, der Server mit einem VollText, Hover und ClickEvent ausgestattet.|
+|%other_server%|Der Server, auf dem Spieler befindet. Dabei wird, falls ein ServerReplacer im Channel für diesen Server existiert, der Server mit einem VollText, Hover und ClickEvent ausgestattet.|
+|%world%|Die Welt, auf dem Spieler befindet. Dabei wird, falls ein WeltReplacer im Channel für diesen Server existiert, die Welt mit einem VollText, Hover und ClickEvent ausgestattet.|
+|%other_world%|Die Welt, auf dem Spieler befindet. Dabei wird, falls ein WeltReplacer im Channel für diesen Server existiert, die Welt mit einem VollText, Hover und ClickEvent ausgestattet.|
+|%newline%|Es wird einen neue Zeile angebrochen.|
 |||
 |%channel%|Erstellt ein Text mit dem IngameChatName, dazu ein informativer Hover und als ClickEvent das Symbol des Channels um direkt in dem Channel schreiben zu können.|
 |%prefixhigh%|Das höchste Prefix des Spieler.|
@@ -372,8 +372,8 @@ local:
   InChatColorMessage: '&f'
   Permission: scc.channels.local
   JoinPart: '&fLokal &7= &fKein Symbol'
-  ChatFormat: '&7[%time%&7] %channel% %prefixhigh% %playername_with_prefixhighcolorcode%
-    %suffixhigh%&7: %message%'
+  ChatFormat: '&7[%time%&7] %channel% %prefixall% %playername_with_prefixhighcolorcode%
+    %suffixall%&7: %message%'
   UseSpecificServer: false
   UseSpecificsWorld: false
   UseBlockRadius: 50
@@ -406,4 +406,41 @@ local:
 **Team**<br>
 Der Channel soll so ausgerichtet sein, dass nur jene Spieler die Nachricht lesen können, welche im Serverteam sind.
 ```
+team:
+  UniqueIdentifierName: Team
+  Symbol: +t
+  InChatName: '&c[Team]'
+  InChatColorMessage: '&c'
+  Permission: scc.channels.team
+  JoinPart: '&cTeam &7= &c+t'
+  ChatFormat: '&7[%time%&7] %channel% %prefixhigh% %playername_with_prefixhighcolorcode%
+    %suffixhigh%&7: %message%'
+  UseSpecificServer: false
+  UseSpecificsWorld: false
+  UseBlockRadius: 0
+  MinimumTimeBetweenMessages: 500
+  MinimumTimeBetweenSameMessages: 1000
+  PercentOfSimiliarityOrLess: 75.0
+  TimeColor: '&7'
+  PlayernameCustomColor: '&e'
+  OtherPlayernameCustomColor: '&e'
+  SeperatorBetweenPrefix: ' '
+  SeperatorBetweenSuffix: ' '
+  ServerConverter:
+  - proxy;&2BungeeCord;/warp spawn;&eDer Proxy ist der Verwalter aller Spigotserver.
+  - hub;&aHub;/warp hub;&eVom Hub kommst du zu alle~!~&eandere Server.
+  - wirtschaft;&cWirtschaft;/warp spawn;&eDer Spawn von &6Secret&1Craft
+  WorldConverter:
+  - spawn;&aSpawn;/warp spawn;&eVom Spawn kommst du zu alle~!~&eandere Server.
+  - nether;&cNether;/warp nether;&cDie Hölle
+  UseColor: false
+  UseItemReplacer: true
+  UseBookReplacer: true
+  UseRunCommandReplacer: true
+  UseSuggestCommandReplacer: true
+  UseWebsiteReplacer: true
+  UseEmojiReplacer: true
+  UseMentionReplacer: true
+  UsePositionReplacer: true
+  MentionSound: ENTITY_WANDERING_TRADER_REAPPEARED
 ```
