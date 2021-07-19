@@ -16,4 +16,5 @@ How To [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How
 * Wordfilter [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#wordfilter)
 * ChannelGui [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#gui-1)
 * Item/Book Replacer [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#items)
+* Emoji [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#emoji)
 * Channel Examples [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#channel-examples)
