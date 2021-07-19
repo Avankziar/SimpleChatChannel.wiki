@@ -1,5 +1,5 @@
 Willkommen zum Wiki von SimpleChatChannels (SCC)!
-<br>**Info, alle im SCC Wiki enthaltenen Bilder und Videos können für nicht kommerzielle Zwecke benutzt werden.**
+<br>**Info, alle im SCC Wiki enthaltenen Information, Bilder und Videos können für nicht kommerzielle Zwecke benutzt werden.**
 
 # Beschreibung
 SCC ist ein Chatplugin, welches Funktionen hier für zu Verfügung stellt.
