@@ -356,8 +356,54 @@ Um den Item & BookReplacer nutzen zu können, muss man bestimmte Schritte einhal
 * Zuerst nimmt man das gewünschte Item (Bei Bücher, muss dieses Signiert sein, damit man es lesen kann) ins Inventar.
 * Danach gibt man **/scc item** ein. Es öffnet sich ein Gui/Inventar, sofern man die Rechte besitzt.
 * Um ein Item zu deinen Replacern hinzuzufügen, klicke einfach auf das Item in dem Unteren Teil der Gui. (Dei eigentliches Inventar). Um ein Item aus denen Replacer zu löschen, klicke auf das Item im Oberen Teil.
-* Das Item wurde nun hinzugefügt. Es hat automatisch eine fortlaufende Nummer als ReplacerNamen bekommen. Bspw. Würde man das Item nun mit <item:1599> im Chat angezeigt bekommen.
+* Das Item wurde nun hinzugefügt. Es hat automatisch eine fortlaufende Nummer als ReplacerNamen bekommen. Bspw. Würde man das Item nun mit &lt;item:1599&gt; im Chat angezeigt bekommen.
 * Um alle eigenen Replacer einzusehen, gibt man **/scc item replacers** ein. Nun werden alle Replacers mit Hover (wie sie dann im Chat angezeigt werden) und ZugangsNamen/Id angegeben.
 * Möchtest du den ZugangsName/ID ändern, so suche dir den alten Namen/ID heraus und gebe ein **/scc item rename &lt;Alter Name&gt; &lt;Neuer Name&gt;** ein.
 * Fertig
 # Channel Examples
+Es folgen einige Channel Beispiele mit Erklärung zum Zweck dieser.<br>
+**Lokal**<br>
+Der Channel soll so ausgerichtet sein, dass nur jene Spieler die Nachricht lesen können, welche maximal 50 Blöcke entfernt sind.
+```
+local:
+  UniqueIdentifierName: Lokal
+  Symbol: 'NULL'
+  InChatName: '&f[Lokal]'
+  InChatColorMessage: '&f'
+  Permission: scc.channels.local
+  JoinPart: '&fLokal &7= &fKein Symbol'
+  ChatFormat: '&7[%time%&7] %channel% %prefixhigh% %playername_with_prefixhighcolorcode%
+    %suffixhigh%&7: %message%'
+  UseSpecificServer: false
+  UseSpecificsWorld: false
+  UseBlockRadius: 50
+  MinimumTimeBetweenMessages: 500
+  MinimumTimeBetweenSameMessages: 1000
+  PercentOfSimiliarityOrLess: 75.0
+  TimeColor: '&7'
+  PlayernameCustomColor: '&e'
+  OtherPlayernameCustomColor: '&e'
+  SeperatorBetweenPrefix: ' '
+  SeperatorBetweenSuffix: ' '
+  ServerConverter:
+  - proxy;&2BungeeCord;/warp spawn;&eDer Proxy ist der Verwalter aller Spigotserver.
+  - hub;&aHub;/warp hub;&eVom Hub kommst du zu alle~!~&eandere Server.
+  - wirtschaft;&cWirtschaft;/warp spawn;&eDer Spawn von &6Secret&1Craft
+  WorldConverter:
+  - spawn;&aSpawn;/warp spawn;&eVom Spawn kommst du zu alle~!~&eandere Server.
+  - nether;&cNether;/warp nether;&cDie Hölle
+  UseColor: false
+  UseItemReplacer: true
+  UseBookReplacer: true
+  UseRunCommandReplacer: true
+  UseSuggestCommandReplacer: true
+  UseWebsiteReplacer: true
+  UseEmojiReplacer: true
+  UseMentionReplacer: true
+  UsePositionReplacer: true
+  MentionSound: ENTITY_WANDERING_TRADER_REAPPEARED
+```
+**Team**<br>
+Der Channel soll so ausgerichtet sein, dass nur jene Spieler die Nachricht lesen können, welche im Serverteam sind.
+```
+```
