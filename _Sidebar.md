@@ -1,8 +1,8 @@
-Home [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home)<br>
-* Features [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home#features)
-* Future Features [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home#future-features)
+Home [ENG](https://github.com/Avankziar/SimpleChatChannel/wiki/ENG-Home) [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home)<br>
+* Features [ENG](https://github.com/Avankziar/SimpleChatChannel/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home#features)
+* Future Features [ENG](https://github.com/Avankziar/SimpleChatChannel/wiki/ENG-Home#future-features) [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home#future-features)
 
-Commands [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Command)<br>
+Commands [ENG](https://github.com/Avankziar/SimpleChatChannel/wiki/ENG-Command) [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Command)<br>
 
 How To [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to)
 * Plugin [ENG]() [GER](https://github.com/Avankziar/SimpleChatChannel/wiki/GER-How-to#plugin)
