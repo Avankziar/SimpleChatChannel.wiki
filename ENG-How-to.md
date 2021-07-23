@@ -201,7 +201,7 @@ The property of channels are as follows:<br>
 |Property/Path|Expected Value|Important Value|Description|
 |------------|------------|------------|------------|
 |UniqueIdentifierName|Text|Yes|Internal definition|
-|Symbol|Text|Yes|InputSymbol|
+|Symbol|Text|Yes|InputSymbol, "NULL" for no symbol.|
 |InChatName|Text|Yes|Ingame chat name, full text with color code|
 |InChatColorMessage|Text|Yes|Ingame chat color code, which will be used for the messages posted in this channel|
 |Permission|Text|Yes|The permission to post in the channel. At each join, each channel is checked to see if the permissions are still there. If not, the join will be revoked.|
