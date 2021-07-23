@@ -1,4 +1,4 @@
 Welcome to the SimpleChatChannel wiki!
 
-English Wiki Part => At the moment work in progress!<br>
+English Wiki Part => https://github.com/Avankziar/SimpleChatChannel/wiki/ENG-Home<br>
 German Wiki Part => https://github.com/Avankziar/SimpleChatChannel/wiki/GER-Home
