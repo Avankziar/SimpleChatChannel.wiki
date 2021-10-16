@@ -146,7 +146,7 @@ GuiList: //Do not touchy
 - DUMMY
 ```
 # Permission
-Die nachfolgende Permission sind extra Permissions. Die Permission von Befehlen sind selbsterklärend und befinden sich wie die extra Permission in der commands.yml.
+Die nachfolgende Permission sind extra Permissions (Hier dargestellt sind Dateipfade, da sich die eigentlichen Permissions ändern lassen). Die Permission von Befehlen sind selbsterklärend und **befinden sich wie die extra Permission in der commands.yml**.
 |Permission Pfad|Beschreibung|
 |---------|---------|
 |Bypass.Color.Channel|Die einfache Permission um Farben in Channels nutzen zu dürfen, falls dies im Channel aktiv genutzt werden darf.|
