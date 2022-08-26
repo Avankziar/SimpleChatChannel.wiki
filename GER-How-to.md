@@ -22,6 +22,11 @@ author: Avankziar
 softdepends: [AfkRecord]
 ```
 # Config
+## IFH Administration
+```
+useIFHAdministration: true //Wenn true, dann nutzt Scc für die Sprache, den Server und Mysql alles von dem IFH Anbieter des Interface Administration
+IFHAdministrationPath: scc //Der Path für die IFH Administration
+```
 ## Basic
 ```
 Language: GER //ENG für Englisch, GER für Deutsch, für den Rest siehe Sprache
@@ -40,12 +45,6 @@ Mysql:
   VerifyServerCertificate: false
   User: admin
   Password: not_0123456789
-  TableNameI: simplechatchannelsPlayerData
-  TableNameII: simplechatchannelsIgnorelist
-  TableNameIII: simplechatchannelsPermanentChannels
-  TableNameIV: simplechatchannelsItemJson
-  TableNameV: simplechatchannelsPlayerUsedChannels
-  TableNameVI: simplechatchannelsChatMails
 ```
 ## Mail
 ```
@@ -206,6 +205,10 @@ Die Eigenschaft von Channels sind wie folgt:<br>
 |Permission|Text|Ja|Die Permission, damit man in den Channel schreiben kann. Bei jedem Join wird jeder Channel geprüft, ob die Rechte noch vorhanden sind. Falls nicht, wird der Zutritt widerrufen.|
 |JoinPart|Text|Ja|Der Teil, welches beim Joinen unter "Aktive Channels:" aufgezeigt wird.|
 |ChatFormat|Text als Format|Ja|Das generelle Formal, Aufbau, des Channels. Mehr dazu in ChatFormat.|
+|UseIncludedServer|TextListe|Nein|Aktiviert die IncludedServerfunktion|
+|IncludedServer|TextListe|Nein|IncludedServer befähigt nun Channels dazu, die Server, wo sich der/die Spieler befinden mit der Liste abzugleichen. Solange die Spieler auf den Server sind, welche die Liste nennt, können sie im Channel schreiben bzw. Nachrichten empfangen.|
+|UseExcludedServer|TextListe|Nein|Aktiviert die ExcludedServerfunktion|
+|ExcludedServer|TextListe|Nein|ExcludedServer befähigt nun Channels dazu, die Server, wo sich der/die Spieler befinden mit der Liste abzugleichen. Solange die Spieler NICHT auf den Server sind, welche die Liste nennt, können sie im Channel schreiben bzw. Nachrichten empfangen.|
 |UseSpecificServer|Boolean|Nein|Wahrheitswert, welcher definiert, ob nur die Spieler, mit der Berechtigung, eine Nachricht lesen können, sofern sich der Absender auf dem gleichen Spigot Server befindet. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
 |UseSpecificsWorld|Boolean|Nein|Wahrweitswert, welcher definiert, ob nur die Spieler, mit der Berechtigung, einen Nachricht lesen könne, sofern sich der Absender auf der gleichen Welt befindet. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
 |UseBlockRadius|Integer/Ganzzahl|Nein|Definiert den Blockradius, sofern man die Berechtigung hat, dass man die Nachricht nur in einer Bestimmten Reichweite sehen kann. UseSpecificServer, UseSpecificsWorld und UseBlockRadius schließen sich gegenseitig aus. Dabei wird immer zuerst der Server, dann die Welt und erst zuletzt der Blockradius bedient.|
