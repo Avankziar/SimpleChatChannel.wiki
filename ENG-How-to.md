@@ -22,6 +22,11 @@ author: Avankziar
 softdepends: [AfkRecord]
 ```
 # Config
+## IFH Administration
+```
+useIFHAdministration: true //If true, then Scc uses everything from the IFH provider of the interface administration for the language, server and mysql.
+IFHAdministrationPath: scc //The Path for the IFH Administration
+```
 ## Basic
 ```
 Language: GER //ENG for English, GER for German, for the rest see language
@@ -40,12 +45,6 @@ Mysql:
   VerifyServerCertificate: false
   User: admin
   Password: not_0123456789
-  TableNameI: simplechatchannelsPlayerData
-  TableNameII: simplechatchannelsIgnorelist
-  TableNameIII: simplechatchannelsPermanentChannels
-  TableNameIV: simplechatchannelsItemJson
-  TableNameV: simplechatchannelsPlayerUsedChannels
-  TableNameVI: simplechatchannelsChatMails
 ```
 ## Mail
 ```
@@ -207,6 +206,10 @@ The property of channels are as follows:<br>
 |Permission|Text|Yes|The permission to post in the channel. At each join, each channel is checked to see if the permissions are still there. If not, the join will be revoked.|
 |JoinPart|Text|Yes|The part that is shown when joining under "Active Channels:".
 |ChatFormat|Text as format|Yes|The general formal, structure, of the channel. More about this in ChatFormat.|
+|UseIncludedServer|TextList|No|Activates the IncludedServer function|
+|IncludedServer|TextListe|Nein|IncludedServer now enables channels to match the servers where the player(s) are located with the list. As long as the players are on the servers named in the list, they can write or receive messages in the channel.|
+|UseExcludedServer|TextList|No|Activates the ExcludedServer function|
+|ExcludedServer|TextListe|Nein|ExcludedServer now enables channels to match the servers where the player(s) are located with the list. As long as the players are NOT on the servers that the list names, they can write or receive messages in the channel.|
 |UseSpecificServer|Boolean|No|Truth value which defines if only the players with the permission can read a message if the sender is on the same spigot server. UseSpecificServer, UseSpecificsWorld and UseBlockRadius are mutually exclusive. The server is always served first, then the world and only last the block radius.
 |UseSpecificsWorld|Boolean|No|True value, which defines whether only the players with the permission can read a message, if the sender is on the same world. UseSpecificServer, UseSpecificsWorld and UseBlockRadius are mutually exclusive. The server is always served first, then the world and only last the block radius.
 |UseBlockRadius|Integer/Integer|No|Defines the block radius if you have permission to see the message only within a certain range. UseSpecificServer, UseSpecificsWorld and UseBlockRadius are mutually exclusive. The server is always served first, then the world and only last the block radius.
